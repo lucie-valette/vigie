@@ -14,7 +14,7 @@ SITES = [{
 }]
 
 def is_online(code):
-    return code < 500
+    return code <= 500
 
 
 def check_accessibility(link):
