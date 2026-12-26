@@ -1,0 +1,23 @@
+[
+    {
+        "site": "Moodle",
+        "online": true,
+        "code": 200,
+        "time_ms": 314,
+        "date": "2026-12-26T18:12:22+00:00"
+    },
+    {
+        "site": "ENT",
+        "online": true,
+        "code": 200,
+        "time_ms": 179,
+        "date": "2026-12-26T18:12:22+00:00"
+    },
+    {
+        "site": "GitLab Info",
+        "online": true,
+        "code": 302,
+        "time_ms": 271,
+        "date": "2026-12-26T18:12:23+00:00"
+    }
+]
