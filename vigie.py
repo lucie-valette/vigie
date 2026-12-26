@@ -10,9 +10,6 @@ SITES = [{
 }, {
     "name": "GitLab Info",
     "url": "https://gitlabinfo.iutmontp.univ-montp2.fr"
-}, {
-    "name": "Existe pas",
-    "url": "https://ce-site-nexiste-pas.invalid"
 }]
 
 def is_online(code):
@@ -27,14 +24,14 @@ def check_accessibility(link):
             "site": link["name"],
             "online": is_online_status,
             "code": response.status_code,
-            "time_reponse": response.elapsed.total_seconds()
+            "time_ms": round(response.elapsed.total_seconds() * 1000)
         }
     except requests.exceptions.RequestException as e:
         return {
                 "site": link["name"], 
                 "online": False,
                 "code": None,
-                "time_reponse": None
+                "time_ms": None
                 }
 
 
