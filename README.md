@@ -72,6 +72,8 @@ Le GitLab répond par exemple 302, car il redirige vers sa page de connexion. C'
 - **Le temps de réponse dépend du lieu de la mesure.** Il est plus long depuis GitHub Actions que depuis mon ordinateur.
 - **Il n'y a pas d'historique.** Chaque lancement remplace les résultats précédents.
 
+- **La fréquence actuelle de visite des sites :** 4 fois par jour. Pour ne pas solliciter les sites sans avoir prévenu l'IUT. La conséquence : une panne courte peut être manquée, et nous passerons à 15 minutes après l'accord des administrateurs de l'IUT.
+
 ## La suite
 
 - Lancer le script automatiquement à intervalles réguliers.
