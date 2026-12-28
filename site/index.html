@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vigie : l'état des sites étudiants</title>
+  <meta name="description" content="Moodle, l'ENT et le GitLab de l'IUT de Montpellier répondent-ils ?">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- script.js change data-state : loading, online, offline ou unknown -->
+  <header id="summary" data-state="loading">
+    <div class="content">
+      <p class="brand">Vigie</p>
+      <h1 id="title">Chargement des résultats</h1>
+      <p id="advice"></p>
+      <p id="checked"></p>
+    </div>
+  </header>
+
+  <main class="content">
+    <ul id="sites"></ul>
+    <noscript>Active JavaScript pour voir les résultats.</noscript>
+  </main>
+
+  <footer class="content">
+    <p>Les temps sont mesurés depuis les serveurs de GitHub. Ils sont souvent plus longs que chez toi.</p>
+    <p>Vigie est un projet étudiant, pas un service officiel de l'université. <a href="https://github.com/lucie-valette/vigie">Voir le code sur GitHub</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
